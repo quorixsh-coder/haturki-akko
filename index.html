@@ -14,7 +14,6 @@
 <meta property="og:title" content="הטורקי · אין שלט. יש תור. יש כדור.">
 <meta property="og:description" content="דוכן הפלאפל הכחול מול בית המשפט בעכו. כל כדור ביד, ישר מהמחבת לפיתה. בונים כרטיס הזמנה ומתקשרים.">
 <meta property="og:url" content="https://quorixsh-coder.github.io/haturki-akko/">
-<link rel="canonical" href="https://quorixsh-coder.github.io/haturki-akko/">
 <meta property="og:image" content="https://quorixsh-coder.github.io/haturki-akko/booth.webp">
 <meta property="og:image:width" content="1255">
 <meta property="og:image:height" content="834">
@@ -23,8 +22,9 @@
 <meta name="twitter:title" content="הטורקי · פלאפל בעכו">
 <meta name="twitter:description" content="אין שלט. יש תור. יש כדור. יהושפט 24, עכו.">
 <meta name="twitter:image" content="https://quorixsh-coder.github.io/haturki-akko/booth.webp">
-<!-- בעת העלאה לדומיין: להחליף og:image ו-canonical לכתובות מלאות (https://domain/...) — וואטסאפ לא מציג תמונה בנתיב יחסי -->
-<meta name="robots" content="index, follow, max-image-preview:large">
+<!-- בעת העלאה לדומיין: להחליף og:image לכתובת מלאה (https://domain/...). במצב הדגמה אין canonical והעמוד noindex — וואטסאפ לא מציג תמונה בנתיב יחסי -->
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant","name":"הטורקי","alternateName":"הפלאפל הכחול","description":"דוכן פלאפל ותיק בעכו, כדורים שמגולגלים ביד ומטוגנים במקום.","image":"https://quorixsh-coder.github.io/haturki-akko/booth.webp","telephone":"+972-4-818-3778","address":{"@type":"PostalAddress","streetAddress":"יהושפט 24","addressLocality":"עכו","addressCountry":"IL"},"servesCuisine":["פלאפל","Falafel"],"priceRange":"₪","hasMap":"https://www.google.com/maps/place/?q=place_id:ChIJq07ATlHIHRURIUL4NhAliSU","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"10:30","closes":"20:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.6","reviewCount":"537","bestRating":"5"}}
 </script>
@@ -554,7 +554,7 @@ footer{padding-bottom:64px}
 
 <a class="skip" href="#main">דלג לתוכן</a>
 
-<div class="demo" role="note"><b>אתר לדוגמה שהוכן עבור הטורקי.</b> אינו האתר הרשמי של העסק עד לאישורו. הזמנות לא נשלחות.</div>
+<div class="demo" role="note">הצעת עיצוב לא רשמית שהוכנה עבור הטורקי ולא אושרה על ידו. אין זה האתר הרשמי של העסק. הזמנות ופניות דרך העמוד אינן נשלחות לעסק.</div>
 
 <header class="top" id="topbar">
   <a class="brand" href="#top" aria-label="הטורקי, לראש העמוד"><svg aria-hidden="true"><use href="#mk"/></svg><b>הטורקי</b></a>
@@ -747,11 +747,12 @@ footer{padding-bottom:64px}
               <p class="place">ההזמנה מחייבת רק אחרי אישור טלפוני של הדוכן. ביטול: בטלפון, עד <span class="ph-i">[__ דקות]</span> לפני שעת האיסוף <span class="ph-i">[לעדכון ע״י בעל העסק]</span>. <button type="button" class="lk" data-legal="cancel">מדיניות ביטולים</button></p>
               <div class="vh" aria-hidden="true"><label>חברה<input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
               <p class="err" id="coErr" role="alert"></p>
-              <div class="tf"><button class="btn btn-sm" type="button" id="tkBack">חזרה</button><button class="btn btn-em btn-sm" type="submit">סיום הכרטיס</button></div>
+              <p class="place" data-demo-only>זו הדגמה: הכרטיס לא נשלח לדוכן. להזמנה אמיתית מתקשרים: <a class="ltr" href="tel:048183778">04-818-3778</a>.</p>
+              <div class="tf"><button class="btn btn-sm" type="button" id="tkBack">חזרה</button><button class="btn btn-em btn-sm" type="submit" data-live="סיום הכרטיס">הדגמה – ההזמנה לא נשלחת לעסק</button></div>
             </form>
             <div id="stDone" hidden>
               <div class="done-mark" id="doneMark"><span class="stamp" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M5 14.5l6 6L23 8" stroke="#f1e9d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><p id="doneHi" tabindex="-1">נתראה בתור.</p></div>
-              <p class="note" style="margin-bottom:10px">ככה הכרטיס נראה כשמקריאים אותו לדוכן. בגרסת ההדגמה הוא לא נשלח לשום מקום.</p>
+              <p class="note" style="margin-bottom:10px" data-demo-only>זו הדגמה בלבד. ההזמנה לא נשלחה לעסק. להזמנה אמיתית התקשרו ל-<a class="ltr" href="tel:048183778">04-818-3778</a></p>
               <pre class="out" id="tkOut"></pre>
               <button class="btn btn-em" type="button" id="copyOrder">העתקת ההזמנה</button>
               <p class="note" style="margin-top:12px">להזמנה אמיתית מתקשרים לדוכן: <span class="phone ltr">04-818-3778</span> <button class="copy" type="button" data-copy-phone>העתקה</button></p>
@@ -803,10 +804,11 @@ footer{padding-bottom:64px}
           </div>
           <label class="chk"><input type="checkbox" id="tConsent" required> <span>אני מאשר/ת שהפרטים ישמשו לטיפול בהזמנה בלבד.</span></label>
           <div class="tbtns">
-            <button class="btn btn-gold" type="submit">שליחת בקשה למגש <span class="ar" aria-hidden="true">←</span></button>
+            <button class="btn btn-gold" type="submit" data-live="שליחת בקשה למגש">הדגמה – ההזמנה לא נשלחת לעסק</button>
             <button class="btn" type="button" id="trayToCart">הוספה לכרטיס <span class="ar" aria-hidden="true">+</span></button>
           </div>
           <div class="vh" aria-hidden="true"><label>חברה<input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
+          <p class="note" data-demo-only>זו הדגמה: הבקשה לא נשלחת לדוכן. לבקשה אמיתית: <a class="ltr" href="tel:048183778">04-818-3778</a>.</p>
           <p class="msg" id="tMsg" role="status"></p>
           <p class="note">הערכה בלבד: כ-40 כדורים בקילו, כ-70 גרם לאדם בכיבוד. הכמות הסופית נקבעת מול הדוכן, וההזמנה מחייבת רק אחרי אישורו. ביטול הזמנת מגש: עד <span class="ph-i">[__ שעות]</span> לפני, בטלפון <span class="ph-i">[לעדכון ע״י בעל העסק]</span>.</p>
         </div>
@@ -840,7 +842,7 @@ footer{padding-bottom:64px}
         <div><b>2</b><span>מחבתות במקביל</span></div>
         <div><b>0</b><span>שלטים מעל החלון</span></div>
       </div>
-      <p class="src">הכינוי "הכחול" לפי מפת הפלאפליות של ynet. מקורות: <a href="https://www.ynet.co.il/articles/0,7340,L-5355420,00.html" target="_blank" rel="noopener noreferrer">כתבת ynet, 2018</a> · <a href="https://www.ynet.co.il/food/article/b1aqgveep" target="_blank" rel="noopener noreferrer">כתבת ynet, 2023</a> · עמוד הדוכן באתר עמותת תפוח (<span class="ltr">60+</span> שנה).</p>
+      <p class="src">הכינוי "הכחול" לפי מפת הפלאפליות של ynet. מקורות: <a href="https://www.ynet.co.il/articles/0,7340,L-5355420,00.html" target="_blank" rel="noopener noreferrer">כתבת ynet, 2018</a> · <a href="https://www.ynet.co.il/food/article/b1aqgveep" target="_blank" rel="noopener noreferrer">כתבת ynet, 2023</a> · עמוד הדוכן באתר עמותת תפוח (<span class="ltr">60+</span> שנה). הנתונים (שנים, דורות) לפי פרסומים אלה וטרם אומתו מול בעל העסק <span class="ph-i">[לאימות]</span>.</p>
     </div>
   </div>
 </section>
@@ -853,10 +855,10 @@ footer{padding-bottom:64px}
     </header>
     <p class="score"><b class="num">4.6</b><span>מתוך 5 בגוגל מפות · <span class="num">537</span> ביקורות</span><small>נכון ליום הכנת ההדגמה</small></p>
     <ul class="qs">
-      <li data-rv><figure><blockquote>״הכדורים פשוט נשפכים מהפיתה. מנה ענקית, טרייה, ומגיעה מהר.״</blockquote><figcaption>מתוך ביקורות גוגל · בתרגום חופשי ובקיצור</figcaption></figure></li>
-      <li data-rv style="--i:2"><figure><blockquote>״בזמן שהמנה שלך מתטגנת, נותנים לך כדור לטעום.״</blockquote><figcaption>מתוך ביקורות גוגל · בתרגום חופשי ובקיצור</figcaption></figure></li>
-      <li data-rv style="--i:4"><figure><blockquote>״שירות מהיר ומקצועי עם חיוך, ושמו לי גם טחינה וחריף בשקיות לדרך.״</blockquote><figcaption>מתוך ביקורות גוגל · בתרגום חופשי ובקיצור</figcaption></figure></li>
-      <li data-rv style="--i:6"><figure><blockquote>״נקי וטעים. הפלאפל הכי טוב שאכלתי.״</blockquote><figcaption>מתוך ביקורות גוגל · בתרגום חופשי ובקיצור. דעת הכותב/ת</figcaption></figure></li>
+      <li data-rv data-review-source="google-maps"><figure><blockquote>״הכדורים פשוט נשפכים מהפיתה. מנה ענקית, טרייה, ומגיעה מהר.״</blockquote><figcaption>מתוך ביקורות גוגל · בתרגום חופשי ובקיצור</figcaption></figure></li>
+      <li data-rv style="--i:2" data-review-source="google-maps"><figure><blockquote>״בזמן שהמנה שלך מתטגנת, נותנים לך כדור לטעום.״</blockquote><figcaption>מתוך ביקורות גוגל · בתרגום חופשי ובקיצור</figcaption></figure></li>
+      <li data-rv style="--i:4" data-review-source="google-maps"><figure><blockquote>״שירות מהיר ומקצועי עם חיוך, ושמו לי גם טחינה וחריף בשקיות לדרך.״</blockquote><figcaption>מתוך ביקורות גוגל · בתרגום חופשי ובקיצור</figcaption></figure></li>
+      <li data-rv style="--i:6" data-review-source="google-maps"><figure><blockquote>״נקי וטעים. הפלאפל הכי טוב שאכלתי.״</blockquote><figcaption>מתוך ביקורות גוגל · בתרגום חופשי ובקיצור. דעת הכותב/ת</figcaption></figure></li>
     </ul>
   </div>
 </section>
@@ -916,7 +918,7 @@ footer{padding-bottom:64px}
     </div>
     <div class="f-col">
       <h2>אתר לדוגמה</h2>
-      <p>אתר לדוגמה שהוכן עבור הטורקי. אינו האתר הרשמי של העסק עד לאישורו, והזמנות לא נשלחות.</p>
+      <p>הצעת עיצוב לא רשמית שהוכנה עבור הטורקי ולא אושרה על ידו. אין זה האתר הרשמי של העסק. הזמנות ופניות דרך העמוד אינן נשלחות לעסק.</p>
       <p>כל התמונות באתר הן תמונות המחשה, ואינן צילומים של הדוכן.</p>
     </div>
   </div>
@@ -962,6 +964,15 @@ const CONFIG = {
   // 0 = ראשון. לפי גוגל: א׳–ה׳ 10:30–20:00, שישי ושבת סגור
   hours: [["10:30","20:00"],["10:30","20:00"],["10:30","20:00"],["10:30","20:00"],["10:30","20:00"],null,null]
 };
+/* ===== DEMO switch (protocol Mode A) =====
+   DEMO=true  -> nothing is sent to the business: submit buttons read "הדגמה – ההזמנה לא נשלחת לעסק",
+                 success screens say it is a demo and point to the business phone (04-818-3778).
+   At handover (after written approval + an approved order channel): set CONFIG.demo=false (top of this script).
+   Static demo notes carry [data-demo-only] (hidden when DEMO=false); demo buttons keep their live label in [data-live]. */
+const DEMO=CONFIG.demo,BIZ_TEL="048183778",BIZ_TEL_TXT="04-818-3778",DEMO_BTN="הדגמה – ההזמנה לא נשלחת לעסק";
+const DEMO_DONE_TXT="זו הדגמה בלבד. ההזמנה לא נשלחה לעסק. להזמנה אמיתית התקשרו ל-";
+function demoDone(cls,tag){const p=document.createElement(tag||"p");p.className=cls||"demo-done";p.setAttribute("data-demo-only","");p.append(DEMO_DONE_TXT);const a=document.createElement("a");a.href="tel:"+BIZ_TEL;a.dir="ltr";a.textContent=BIZ_TEL_TXT;p.append(a);return p;}
+if(!DEMO){document.querySelectorAll("[data-live]").forEach(function(b){b.textContent=b.dataset.live;});document.querySelectorAll("[data-demo-only]").forEach(function(e){e.hidden=true;e.style.display="none";});}
 /* התפריט, הביקורות והשעות כתובים כ-HTML סטטי בדף (נקרא גם בלי JavaScript). הסקריפט רק קורא מהם ומוסיף אינטראקציה.
    מחיר הפיתה הגדולה לפי ynet 2023. שאר המחירים להמחשה, לעדכן מול הדוכן */
 const $ = s => document.querySelector(s);
@@ -1104,7 +1115,7 @@ on("#stDetails","submit",e=>{
   const dm=$("#doneMark"); if(dm){ const c=dm.cloneNode(true); dm.replaceWith(c); }
   $("#copyOrder").focus();
 });
-on("#copyOrder","click",()=>copyText(lastMsg,"ההזמנה הועתקה. בגרסת ההדגמה היא לא נשלחת."));
+on("#copyOrder","click",()=>copyText(lastMsg,DEMO?"ההזמנה הועתקה. זו הדגמה: היא לא נשלחה לעסק.":"ההזמנה הועתקה."));
 on("#newOrder","click",()=>{ $("#cc").checked=false; lastMsg=""; $("#tkOut").textContent=""; showStep("lines"); renderTicket(); $("#ticket").focus(); });
 
 /* ticket as bottom sheet on mobile */
@@ -1178,7 +1189,7 @@ on("#calc","submit",e=>{
   if(!cs.checked){m.classList.add("bad");m.textContent="צריך לאשר את השימוש בפרטים לטיפול בהזמנה.";cs.setAttribute("aria-invalid","true");cs.focus();return;}
   if(!guardOk(e.target)) return;
   m.classList.remove("bad");
-  m.textContent=`בקשה ל-${r.kg} קילו ו-${r.pitas} פיתות מוכנה. בגרסת ההדגמה היא לא נשלחת לדוכן.`;
+  m.textContent=`בקשה ל-${r.kg} קילו ו-${r.pitas} פיתות מוכנה. `; if(DEMO) m.append(demoDone("x","span"));
   ph.value=""; cs.checked=false;
 });
 
